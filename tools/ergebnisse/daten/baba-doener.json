@@ -1,6 +1,5 @@
 {
-  "veroeffentlichen": false,
-  "grund": "Zahlen stammen aus den internen Statistiken. Einwilligung gilt nur für öffentlich sichtbare Zahlen. Vor der Veröffentlichung durch Werte aus den öffentlichen Profilen ersetzen.",
+  "veroeffentlichen": true,
   "slug": "baba-doener",
   "reihenfolge": 2,
   "name": "Baba Döner & Iskender",

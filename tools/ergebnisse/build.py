@@ -466,7 +466,7 @@ def render_datenbasis(k):
         <div class="border-t border-dim-gray pt-10 max-w-3xl">
           <p class="font-label-bold text-xs uppercase tracking-[0.2em] text-tertiary mb-4">Datenbasis</p>
           <p class="text-tertiary font-body text-sm leading-relaxed mb-4">{e(k["datenbasis"])}</p>
-          <p class="text-tertiary font-body text-sm leading-relaxed">Alle Zahlen sind öffentlich auf den Profilen einsehbar und werden mit Einverständnis von {e(k["name"])} veröffentlicht. Ergebnisse sind kundenspezifisch und keine Garantie für künftige Ergebnisse.</p>
+          <p class="text-tertiary font-body text-sm leading-relaxed">Die Zahlen werden mit Einverständnis von {e(k["name"])} veröffentlicht. Werbebudgets und Kosten zeigen wir grundsätzlich nicht. Ergebnisse sind kundenspezifisch und keine Garantie für künftige Ergebnisse.</p>
         </div>
       </section>
 """
@@ -545,7 +545,7 @@ def uebersicht(alle):
             Zahlen statt<br/><span class="gold-glow-text font-black italic lowercase" data-text="versprechen.">versprechen.</span>
           </h1>
           <p class="font-body text-body-lg text-tertiary max-w-2xl text-lg md:text-xl border-l border-dim-gray pl-6 py-2">
-            Jede Agentur verspricht Reichweite. Wir zeigen sie: Hier findest du die Ergebnisse unserer Kunden. Jede Zahl ist öffentlich auf ihren TikTok- und Instagram-Profilen einsehbar, also nachprüfbar. Für laufende Kunden aktualisieren wir die Zahlen jeden Monat.
+            Jede Agentur verspricht Reichweite. Wir zeigen sie: Hier findest du die Ergebnisse unserer Kunden, direkt aus den Statistiken von TikTok, Instagram und Meta. Für laufende Kunden aktualisieren wir die Zahlen jeden Monat.
           </p>
         </div>
       </section>
@@ -566,7 +566,7 @@ def uebersicht(alle):
 {section_head("Factsheets", 'Kunde für <span class="text-bronze italic lowercase">kunde.</span>', "Pro Kunde die wichtigsten Kennzahlen, die stärksten Videos und was wir daraus gelernt haben.")}        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 {chr(10).join(cards)}
         </div>
-        <p class="text-tertiary text-xs font-body mt-10 max-w-3xl">Alle Zahlen sind öffentlich auf den Profilen unserer Kunden einsehbar und werden mit ihrem Einverständnis veröffentlicht. Ergebnisse sind kundenspezifisch und keine Garantie für künftige Ergebnisse. Die Datenbasis steht auf jedem Factsheet.</p>
+        <p class="text-tertiary text-xs font-body mt-10 max-w-3xl">Alle Zahlen werden mit Einverständnis unserer Kunden veröffentlicht, Werbebudgets und Kosten zeigen wir nicht. Ergebnisse sind kundenspezifisch und keine Garantie für künftige Ergebnisse. Die Datenbasis steht auf jedem Factsheet.</p>
       </section>
 """
     return head("Ergebnisse unserer Kunden: Social Media in Zahlen | MarkenDing", description, url, breadcrumb, schema) + body + cta("uebersicht") + FOOT

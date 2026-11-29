@@ -1,6 +1,5 @@
 {
-  "veroeffentlichen": false,
-  "grund": "Zahlen stammen aus den internen Statistiken. Einwilligung gilt nur für öffentlich sichtbare Zahlen. Vor der Veröffentlichung durch Werte aus den öffentlichen Profilen ersetzen.",
+  "veroeffentlichen": true,
   "slug": "btasty",
   "reihenfolge": 3,
   "name": "BTasty Neuhausen",
