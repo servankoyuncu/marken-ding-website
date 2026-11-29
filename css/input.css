@@ -243,3 +243,37 @@ body {
 .reel-row::-webkit-scrollbar {
   display: none;
 }
+
+/* Ergebnis-Factsheets (pages/ergebnisse*.html, erzeugt von tools/ergebnisse/build.py) */
+.case-logo {
+  height: 96px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.case-logo-sm {
+  height: 64px;
+  max-width: 160px;
+  opacity: 0.85;
+}
+.case-logo.logo-on-black {
+  filter: grayscale(1);
+  mix-blend-mode: screen;
+}
+.case-logo.logo-badge {
+  filter: grayscale(1) brightness(2);
+}
+.case-logo.logo-rounded {
+  border-radius: 7px;
+  filter: grayscale(1) brightness(1.15) contrast(1.6);
+}
+.bar-gold {
+  background: #a17e4a;
+}
+.bar-light {
+  background: #e9c086;
+}
+.bar-neutral {
+  background: #4a4a4a;
+}

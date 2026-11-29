@@ -1,0 +1,55 @@
+{
+  "slug": "mados",
+  "reihenfolge": 1,
+  "veroeffentlichen": true,
+  "name": "Mados Uster",
+  "kurzname": "Mados",
+  "logo": "mados.webp",
+  "logo_klasse": "logo-badge logo-rounded",
+  "branche": "Kebabhaus",
+  "ort": "Uster",
+  "status": "aktiv",
+  "seit": "Juni 2026",
+  "zeitraum": "Juni bis November 2026",
+  "kanaele": ["TikTok", "Instagram"],
+  "stand": "27. November 2026",
+  "stand_iso": "2026-11-27",
+  "aufrufe_total": 417851,
+  "meta_description": "Mados Uster auf TikTok und Instagram: 417'851 Videoaufrufe in sechs Monaten, das stärkste Video mit 76'619 Aufrufen. Das Ergebnis-Factsheet von MarkenDing.",
+  "hero": {
+    "zahl": "417'851",
+    "label": "Videoaufrufe in sechs Monaten",
+    "text": "Seit Juni 2026 betreuen wir Mados auf TikTok und Instagram. 54 Videos wurden zusammen über 417'000 Mal angeschaut, das stärkste allein 76'619 Mal."
+  },
+  "kpis": [
+    {"wert": "350'278", "label": "Aufrufe TikTok", "sub": "27 Videos"},
+    {"wert": "67'573", "label": "Aufrufe Instagram", "sub": "27 Reels"},
+    {"wert": "76'619", "label": "Top-Video", "sub": "«Bis bald in Mados!»", "highlight": true},
+    {"wert": "8'172", "label": "Likes", "sub": "TikTok, bei 1'794 Followern"}
+  ],
+  "videos": {
+    "titel": "Die stärksten Videos",
+    "text": "TikTok liefert den Grossteil der Reichweite. Die gleichen Videos holen dort im Schnitt sechsmal so viele Aufrufe wie auf Instagram.",
+    "modus": "plattformen",
+    "liste": [
+      {"titel": "Bis bald in Mados!", "tiktok": 72489, "instagram": 4130},
+      {"titel": "Pizza für 20.-", "tiktok": 46298, "instagram": 1264},
+      {"titel": "Pide für 20.-", "tiktok": 37455, "instagram": 1764},
+      {"titel": "Ali am Tisch", "tiktok": 30096, "instagram": 2998},
+      {"titel": "Ali in Uster", "tiktok": 29496, "instagram": 0},
+      {"titel": "Kids bestellen", "tiktok": 14618, "instagram": 2320}
+    ]
+  },
+  "erkenntnisse": [
+    {"titel": "Gesichter schlagen Food-Bilder", "text": "Videos mit Ali und dem Team holen die meisten Aufrufe, «Bis bald in Mados!» allein 76'619. Reine Stimmungsbilder ohne Hook bleiben auf beiden Plattformen deutlich zurück."},
+    {"titel": "Der Preis als Hook", "text": "«Pizza für 20.-» (47'562) und «Pide für 20.-» (39'219) gehören zu den stärksten Videos. Sie bestätigen die Positionierung: Kebab muss kein Luxus sein."},
+    {"titel": "Jede Plattform hat ihren Hook", "text": "Auf TikTok zieht der Preis: «Pizza für 20.-» holt dort 46'298 Aufrufe, auf Instagram 1'264. Dort funktionieren Nutzinfos wie «Adresse und Öffnungszeiten» (7'394) besser. Deshalb bekommt jede Plattform ihren eigenen Einstieg."}
+  ],
+  "lokal": {
+    "zahl": "11×",
+    "titel": "Präsenz in Uster",
+    "text": "Uster hat rund 36'000 Einwohner. 417'851 Aufrufe entsprechen rechnerisch über elf Aufrufen pro Einwohner. Aufrufe sind nicht gleich Personen, die Grössenordnung zeigt aber, wie präsent Mados in der Region ist."
+  },
+  "datenbasis": "Aufrufe, Likes und Follower, wie sie am 27. November 2026 öffentlich auf den Profilen von Mados auf TikTok (27 Videos) und Instagram (27 Reels) angezeigt wurden. Ältere Instagram-Reels sind nicht enthalten, das Total ist daher ein Mindestwert.",
+  "regionsseite": "social-media-agentur-uster.html"
+}

@@ -1,0 +1,110 @@
+{
+  "veroeffentlichen": false,
+  "grund": "Zahlen stammen aus den internen Statistiken. Einwilligung gilt nur für öffentlich sichtbare Zahlen. Vor der Veröffentlichung durch Werte aus den öffentlichen Profilen ersetzen.",
+  "slug": "baba-doener",
+  "reihenfolge": 2,
+  "name": "Baba Döner & Iskender",
+  "kurzname": "Baba",
+  "logo": "baba-doener.webp",
+  "logo_klasse": "logo-on-black",
+  "branche": "Döner & İskender",
+  "ort": "Zürich",
+  "status": "aktiv",
+  "seit": "",
+  "zeitraum": "26. Oktober bis 24. November 2026",
+  "kanaele": [
+    "Instagram",
+    "TikTok",
+    "Meta Ads"
+  ],
+  "stand": "25. November 2026",
+  "stand_iso": "2026-11-25",
+  "aufrufe_total": 137843,
+  "meta_description": "Baba Döner & Iskender Zürich: 100'243 Instagram-Aufrufe mit vier Reels in 30 Tagen, 2'919 Shares, TikTok +51 %. Das Ergebnis-Factsheet von MarkenDing.",
+  "hero": {
+    "zahl": "100'243",
+    "label": "Instagram-Aufrufe mit vier Reels in 30 Tagen",
+    "text": "Ein Reel pro Woche, dazu zwei Reichweiten-Kampagnen auf Instagram und Facebook. Die vier Reels wurden über 100'000 Mal angeschaut und 2,4-mal so oft geteilt wie geliked."
+  },
+  "kpis": [
+    {
+      "wert": "2'919",
+      "label": "Mal geteilt",
+      "sub": "Instagram, 2,4-mal so oft wie geliked",
+      "highlight": true
+    },
+    {
+      "wert": "37'600",
+      "label": "Aufrufe TikTok",
+      "sub": "+51 % zu den 28 Tagen davor"
+    },
+    {
+      "wert": "705",
+      "label": "Mal gespeichert",
+      "sub": "für einen späteren Besuch vorgemerkt"
+    },
+    {
+      "wert": "211'069",
+      "label": "Werbe-Impressionen",
+      "sub": "Meta-Kampagnen"
+    }
+  ],
+  "reels": {
+    "titel": "Die vier Reels",
+    "text": "Alle vier zeigen, was hinter dem Produkt steckt: Zubereitung, Zeit und Sorgfalt.",
+    "liste": [
+      {
+        "titel": "«Warum ist unser Döner teuer?»",
+        "text": "Frage-Format vor dem Restaurant. Erklärt Qualität und Preis direkt und offen."
+      },
+      {
+        "titel": "«Unser ganzer Stolz»",
+        "text": "Der Schnitt am Spiess. Das Handwerk steht im Mittelpunkt."
+      },
+      {
+        "titel": "«İskender ASMR»",
+        "text": "Close-up auf das Fleisch, der Sound trägt das Video."
+      },
+      {
+        "titel": "«Warum so lange?»",
+        "text": "Holzkohle-Grill und langsames Garen bei schwacher Hitze."
+      }
+    ]
+  },
+  "paid": {
+    "titel": "Meta-Kampagnen",
+    "text": "Zwei Kampagnen auf Instagram und Facebook mit dem Ziel Reichweite: möglichst viele Menschen in der Region mit Baba in Kontakt bringen.",
+    "kampagnen": [
+      {
+        "name": "Reichweite · Kampagne 1",
+        "reichweite": 59031,
+        "impressionen": 172874,
+        "frequenz": "2,9"
+      },
+      {
+        "name": "Reichweite · Kampagne 2",
+        "reichweite": 24092,
+        "impressionen": 38195,
+        "frequenz": "1,6"
+      }
+    ],
+    "total_reichweite": "59'031 bis 83'123",
+    "total_impressionen": 211069,
+    "hinweis": "Die Reichweiten der beiden Kampagnen lassen sich nicht exakt addieren, weil einzelne Personen von beiden erreicht worden sein können."
+  },
+  "erkenntnisse": [
+    {
+      "titel": "Qualität zeigen statt behaupten",
+      "text": "Die Videos zeigen Zubereitung, Zeit und Sorgfalt. Baba wird so als Restaurant mit Anspruch wahrgenommen, nicht als gewöhnlicher Kebab-Laden."
+    },
+    {
+      "titel": "Fragen als Einstieg",
+      "text": "Hooks wie «Warum…?» greifen auf, was sich Zuschauer selbst fragen, und halten sie bis zur Antwort im Video."
+    },
+    {
+      "titel": "Werbung und Content ergänzen sich",
+      "text": "Die Meta-Kampagnen sorgen für Bekanntheit in der Breite, die organischen Videos für Interaktion und Weiterempfehlung."
+    }
+  ],
+  "datenbasis": "Instagram-Insights (25. Oktober bis 24. November 2026), TikTok-Analyse (27. Oktober bis 23. November 2026, verglichen mit den 28 Tagen davor) und Meta-Werbeanzeigenmanager, Stand 25. November 2026."
+}

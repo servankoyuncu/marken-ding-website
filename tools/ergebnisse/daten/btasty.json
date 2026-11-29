@@ -1,0 +1,165 @@
+{
+  "veroeffentlichen": false,
+  "grund": "Zahlen stammen aus den internen Statistiken. Einwilligung gilt nur für öffentlich sichtbare Zahlen. Vor der Veröffentlichung durch Werte aus den öffentlichen Profilen ersetzen.",
+  "slug": "btasty",
+  "reihenfolge": 3,
+  "name": "BTasty Neuhausen",
+  "kurzname": "BTasty",
+  "logo": "btasty.webp",
+  "logo_klasse": "logo-badge",
+  "branche": "Imbiss",
+  "ort": "Neuhausen am Rheinfall",
+  "status": "abgeschlossen",
+  "seit": "Juni 2026",
+  "zeitraum": "Juni bis November 2026",
+  "kanaele": [
+    "TikTok",
+    "Instagram"
+  ],
+  "stand": "9. November 2026",
+  "stand_iso": "2026-11-09",
+  "aufrufe_total": 179259,
+  "meta_description": "BTasty Neuhausen: über 179'000 Videoaufrufe in fünf Monaten ohne Werbebudget, 490 neue TikTok-Follower von null. Das Ergebnis-Factsheet von MarkenDing.",
+  "hero": {
+    "zahl": "179'000+",
+    "label": "Videoaufrufe in fünf Monaten, ohne Werbebudget",
+    "text": "BTasty startete auf TikTok bei null. Nach fünf Monaten verteilte der Algorithmus die Videos aktiv an neue Zuschauer: 82 % der TikTok-Aufrufe kamen über die «Für dich»-Seite. Ohne einen Franken Werbebudget."
+  },
+  "kpis": [
+    {
+      "wert": "130'400",
+      "label": "Aufrufe TikTok",
+      "sub": "seit Start"
+    },
+    {
+      "wert": "48'859",
+      "label": "Aufrufe Instagram",
+      "sub": "letzte 90 Tage, +100 %"
+    },
+    {
+      "wert": "490",
+      "label": "Neue Follower",
+      "sub": "TikTok, von null aufgebaut",
+      "highlight": true
+    },
+    {
+      "wert": "1'600",
+      "label": "Mal geteilt",
+      "sub": "TikTok, seit Start"
+    }
+  ],
+  "trichter": {
+    "titel": "Vom Video zum Follower",
+    "stufen": [
+      {
+        "wert": 130400,
+        "label": "Videoaufrufe",
+        "sub": ""
+      },
+      {
+        "wert": 5100,
+        "label": "Profilbesuche",
+        "sub": "3,9 % der Aufrufe"
+      },
+      {
+        "wert": 490,
+        "label": "Neue Follower",
+        "sub": "fast jeder 10. Profilbesucher"
+      }
+    ]
+  },
+  "videos": {
+    "titel": "Gesichter schlagen Produkte",
+    "text": "Videos mit einer Person vor der Kamera erreichen im Schnitt 4'336 Aufrufe, reine Produkt- oder Logo-Videos 2'212. Fast das Doppelte.",
+    "modus": "gesicht",
+    "liste": [
+      {
+        "titel": "Hallo Zusammen (Pizzaofen)",
+        "wert": 7005,
+        "gesicht": true
+      },
+      {
+        "titel": "Penne mit Tomatensauce",
+        "wert": 5353,
+        "gesicht": true
+      },
+      {
+        "titel": "Begrüssung in der Küche",
+        "wert": 5267,
+        "gesicht": true
+      },
+      {
+        "titel": "YES YES",
+        "wert": 4936,
+        "gesicht": true
+      },
+      {
+        "titel": "Pide, auf Chinesisch untertitelt",
+        "wert": 4595,
+        "gesicht": true
+      },
+      {
+        "titel": "Vorstellung an der Theke",
+        "wert": 4065,
+        "gesicht": true
+      },
+      {
+        "titel": "Cevapcici im Taschenbrot",
+        "wert": 3333,
+        "gesicht": false
+      },
+      {
+        "titel": "Und genau deshalb",
+        "wert": 3166,
+        "gesicht": true
+      },
+      {
+        "titel": "Lahmacun by BTasty",
+        "wert": 2509,
+        "gesicht": false
+      },
+      {
+        "titel": "BTasty Presents",
+        "wert": 2456,
+        "gesicht": false
+      }
+    ]
+  },
+  "zuschauer": {
+    "titel": "Wo die Zuschauer sind",
+    "liste": [
+      {
+        "label": "Schweiz",
+        "wert": 90.7
+      },
+      {
+        "label": "Nordmazedonien",
+        "wert": 2.0
+      },
+      {
+        "label": "Deutschland",
+        "wert": 1.9
+      },
+      {
+        "label": "Liechtenstein",
+        "wert": 1.7
+      }
+    ],
+    "text": "Die Reichweite landet dort, wo Gäste tatsächlich vorbeikommen können: über 90 % in der Schweiz."
+  },
+  "erkenntnisse": [
+    {
+      "titel": "Menschen vor der Kamera",
+      "text": "Die sechs erfolgreichsten Videos haben eines gemeinsam: Jemand aus dem Team spricht direkt in die Kamera. Die Menschen hinter BTasty sind das stärkste Argument der Marke."
+    },
+    {
+      "titel": "Neue Menschen erreichen",
+      "text": "Auf Instagram kommen fast 4 von 5 Aufrufen von Menschen, die BTasty noch nicht folgen. Die Reichweite hat sich in 90 Tagen verdoppelt."
+    },
+    {
+      "titel": "Weiterempfehlung",
+      "text": "1'600 Shares heisst: Mehr als jeder 100. Zuschauer hat ein BTasty-Video weitergeschickt. Bei Essen bedeutet das fast immer «da müssen wir hin»."
+    }
+  ],
+  "datenbasis": "TikTok-Analyse seit Start (Juni 2026) und Instagram-Insights vom 11. August bis 8. November 2026, Stand 9. November 2026. Instagram zeigt Statistiken nur 90 Tage rückwirkend, die Instagram-Ergebnisse aus Juni und Juli sind deshalb nicht enthalten. Das Total ist ein Mindestwert."
+}

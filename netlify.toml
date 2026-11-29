@@ -21,6 +21,13 @@
   to = "/pages/partner.html"
   status = 200
 
+# Build tools and their data are not part of the site
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # Custom headers
 [[headers]]
   for = "/empfehlung"
