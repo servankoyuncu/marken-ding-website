@@ -21,6 +21,17 @@
   to = "/pages/partner.html"
   status = 200
 
+# Results factsheets: only shared as a link when pitching (not linked on the site, noindex)
+[[redirects]]
+  from = "/ergebnisse"
+  to = "/pages/ergebnisse.html"
+  status = 200
+
+[[redirects]]
+  from = "/ergebnisse/:slug"
+  to = "/pages/ergebnisse-:slug.html"
+  status = 200
+
 # Build tools and their data are not part of the site
 [[redirects]]
   from = "/tools/*"
@@ -41,6 +52,16 @@
 
 [[headers]]
   for = "/pages/empfehlung*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/ergebnisse*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/pages/ergebnisse*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 

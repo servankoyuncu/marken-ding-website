@@ -6,10 +6,14 @@ Aufruf aus dem Website-Ordner:
     npm run build:css
 
 Erzeugt pages/ergebnisse.html (Übersicht) und pages/ergebnisse-<slug>.html pro Kunde.
+Die Seiten sind bewusst nicht verlinkt und nicht in Google (noindex), sie werden beim
+Pitchen als Link verschickt: marken-ding.com/ergebnisse und /ergebnisse/<slug>
+(Kurzlinks in netlify.toml). Deshalb verwenden alle Pfade absolute URLs.
 Die erzeugten Seiten nicht von Hand bearbeiten: Änderungen gehören in die JSON-Daten
 oder in dieses Script.
 """
 import json
+import re
 from html import escape
 from pathlib import Path
 
@@ -51,8 +55,7 @@ def head(title, description, url, breadcrumb, extra_schema=None):
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>{e(title)}</title>
   <meta name="description" content="{e(description)}">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="{url}">
+  <meta name="robots" content="noindex, nofollow">
   <!-- Open Graph -->
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(description)}">
@@ -93,7 +96,6 @@ def head(title, description, url, breadcrumb, extra_schema=None):
           <a class="text-stark-white hover:text-bronze transition-colors duration-200" href="../index.html">Home</a>
           <a class="text-stark-white hover:text-bronze transition-colors duration-200" href="about.html">Über uns</a>
           <a class="text-stark-white hover:text-bronze transition-colors duration-200" href="angebot.html">Angebot</a>
-          <a class="text-bronze transition-colors duration-200" href="ergebnisse.html">Ergebnisse</a>
         </nav>
         <a class="btn-brutal bg-bronze/10 border border-bronze text-bronze px-6 py-3 font-label-bold uppercase tracking-widest hover:bg-bronze hover:text-obsidian flex items-center gap-2" href="kontakt.html">Kontakt</a>
       </div>
@@ -121,7 +123,6 @@ FOOT = """    </main>
             <h4 class="font-label-bold text-label-bold uppercase tracking-[0.2em] text-bronze mb-8 flex items-center gap-2"><span class="h-[1px] w-4 bg-bronze block"></span> Unternehmen</h4>
             <ul class="flex flex-col items-start space-y-4 font-body">
               <li><a class="text-secondary hover:text-stark-white hover:pl-2 transition-all duration-300 uppercase text-sm tracking-wider" href="about.html">Über uns</a></li>
-              <li><a class="text-secondary hover:text-stark-white hover:pl-2 transition-all duration-300 uppercase text-sm tracking-wider" href="ergebnisse.html">Ergebnisse</a></li>
               <li><a class="text-secondary hover:text-stark-white hover:pl-2 transition-all duration-300 uppercase text-sm tracking-wider" href="kontakt.html">Kontakt</a></li>
             </ul>
           </div>
@@ -227,7 +228,7 @@ def render_hero(k):
     kanaele = " · ".join(k["kanaele"])
     return f"""      <!-- HERO -->
       <section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter mb-32 relative">
-        <a class="inline-flex items-center gap-2 text-tertiary hover:text-bronze font-label-bold text-xs uppercase tracking-widest mb-12" href="ergebnisse.html"><span class="material-symbols-outlined text-base rotate-180">arrow_forward</span>Alle Ergebnisse</a>
+        <a class="inline-flex items-center gap-2 text-tertiary hover:text-bronze font-label-bold text-xs uppercase tracking-widest mb-12" href="/ergebnisse"><span class="material-symbols-outlined text-base rotate-180">arrow_forward</span>Alle Ergebnisse</a>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end reveal-on-scroll">
           <div class="lg:col-span-7">
             <div class="flex flex-wrap items-center gap-4 mb-8">
@@ -475,7 +476,7 @@ def render_weitere(k, alle):
     andere = [x for x in alle if x["slug"] != k["slug"]]
     if not andere:
         return ""
-    links = "\n".join(f"""          <a class="brutal-border bg-obsidian/60 p-8 flex items-center justify-between gap-6 group" href="ergebnisse-{x["slug"]}.html">
+    links = "\n".join(f"""          <a class="brutal-border bg-obsidian/60 p-8 flex items-center justify-between gap-6 group" href="/ergebnisse/{x["slug"]}">
             <span><span class="block font-display text-xl uppercase mb-1">{e(x["name"])}</span><span class="text-tertiary text-sm">{e(x["hero"]["zahl"])} {e(x["hero"]["label"])}</span></span>
             <span class="material-symbols-outlined text-bronze group-hover:translate-x-1 transition-transform">arrow_forward</span>
           </a>""" for x in andere)
@@ -511,7 +512,7 @@ def uebersicht(alle):
     total_gerundet = zahl(total // 10000 * 10000)
     cards = []
     for k in alle:
-        cards.append(f"""          <a class="brutal-border bg-obsidian/60 backdrop-blur-sm p-10 flex flex-col group reveal-on-scroll" href="ergebnisse-{k["slug"]}.html">
+        cards.append(f"""          <a class="brutal-border bg-obsidian/60 backdrop-blur-sm p-10 flex flex-col group reveal-on-scroll" href="/ergebnisse/{k["slug"]}">
             <div class="flex items-start justify-between gap-4 mb-10">
               <img src="../assets/images/clients/{e(k["logo"])}" alt="{e(k["name"])} Logo" class="case-logo case-logo-sm min-w-0 {e(k["logo_klasse"])}" width="160" height="72" loading="lazy">
               {status_badge(k)}
@@ -571,6 +572,12 @@ def uebersicht(alle):
     return head("Ergebnisse unserer Kunden: Social Media in Zahlen | MarkenDing", description, url, breadcrumb, schema) + body + cta("uebersicht") + FOOT
 
 
+def absolut(html):
+    """Relative Pfade auf absolute umstellen, damit die Seite unter /ergebnisse/<slug> funktioniert."""
+    html = html.replace('"../', '"/')
+    return re.sub(r'href="(?!https?:|/|#|mailto:|tel:)([^"]+\.html(?:#[^"]*)?)"', r'href="/pages/\1"', html)
+
+
 def main():
     daten = [json.loads(p.read_text(encoding="utf-8")) for p in DATEN.glob("*.json")]
     alle = sorted((k for k in daten if k.get("veroeffentlichen", True)), key=lambda k: k["reihenfolge"])
@@ -580,10 +587,10 @@ def main():
             if alt.exists():
                 alt.unlink()
             print(f"zurückgehalten: {k['slug']}")
-    (PAGES / "ergebnisse.html").write_text(uebersicht(alle), encoding="utf-8")
+    (PAGES / "ergebnisse.html").write_text(absolut(uebersicht(alle)), encoding="utf-8")
     print("pages/ergebnisse.html")
     for k in alle:
-        (PAGES / f"ergebnisse-{k['slug']}.html").write_text(factsheet(k, alle), encoding="utf-8")
+        (PAGES / f"ergebnisse-{k['slug']}.html").write_text(absolut(factsheet(k, alle)), encoding="utf-8")
         print(f"pages/ergebnisse-{k['slug']}.html")
 
 
