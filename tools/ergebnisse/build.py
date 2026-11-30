@@ -561,7 +561,7 @@ def uebersicht(alle):
           <p class="md:col-span-7 font-display font-black text-[64px] md:text-[120px] text-stark-white leading-none tracking-tighter">{total_gerundet}+</p>
           <div class="md:col-span-5">
             <p class="font-display text-2xl uppercase text-bronze mb-4">Videoaufrufe</p>
-            <p class="text-secondary font-body">für {"einen Gastro-Betrieb" if len(alle) == 1 else f"{len(alle)} Gastro-Betriebe"} auf TikTok, Instagram und Facebook, in den jeweils ausgewerteten Zeiträumen.</p>
+            <p class="text-secondary font-body">für {"einen Gastro-Betrieb" if len(alle) == 1 else f"{len(alle)} Gastro-Betriebe"} auf TikTok, Instagram, Facebook und YouTube, in den jeweils ausgewerteten Zeiträumen.</p>
           </div>
         </div>
       </section>
