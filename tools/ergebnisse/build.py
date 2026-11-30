@@ -240,7 +240,7 @@ def render_hero(k):
             <img src="../assets/images/clients/{e(k["logo"])}" alt="{e(k["name"])} Logo" class="case-logo {e(k["logo_klasse"])} mb-10" width="200" height="96">
             <h1 class="font-display text-headline-xl md:text-display-md tracking-tighter uppercase leading-[0.9] mb-8">{e(k["name"])}</h1>
             <ul class="flex flex-wrap gap-x-8 gap-y-3 text-secondary font-body text-sm">
-              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-bronze text-lg">location_on</span>{e(k["ort"])} · {e(k["branche"])}</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-bronze text-lg">location_on</span>{e(" · ".join(x for x in [k.get("ort", ""), k["branche"]] if x))}</li>
               <li class="flex items-center gap-2"><span class="material-symbols-outlined text-bronze text-lg">schedule</span>{e(betreuung_text(k))}</li>
               <li class="flex items-center gap-2"><span class="material-symbols-outlined text-bronze text-lg">monitoring</span>{e(kanaele)}</li>
             </ul>
@@ -514,7 +514,8 @@ def factsheet(k, alle):
 def uebersicht(alle):
     url = f"{SITE}/pages/ergebnisse.html"
     total = sum(k["aufrufe_total"] for k in alle)
-    total_gerundet = zahl(total // 10000 * 10000)
+    total_gerundet = (f"{total // 1_000_000} Mio." if total >= 10_000_000
+                      else zahl(total // 10000 * 10000))
     cards = []
     for k in alle:
         cards.append(f"""          <a class="brutal-border bg-obsidian/60 backdrop-blur-sm p-10 flex flex-col group reveal-on-scroll" href="/ergebnisse/{k["slug"]}">
@@ -525,7 +526,7 @@ def uebersicht(alle):
             <p class="font-display font-black text-5xl md:text-6xl text-bronze tracking-tighter leading-none mb-3">{e(k["hero"]["zahl"])}</p>
             <p class="font-display text-lg uppercase mb-6">{e(k["hero"]["label"])}</p>
             <div class="mt-auto pt-6 border-t border-dim-gray flex items-center justify-between gap-4">
-              <span><span class="block font-label-bold text-sm uppercase tracking-widest">{e(k["name"])}</span><span class="text-tertiary text-xs">{e(k["ort"])} · {e(" · ".join(k["kanaele"]))}</span></span>
+              <span><span class="block font-label-bold text-sm uppercase tracking-widest">{e(k["name"])}</span><span class="text-tertiary text-xs">{e(" · ".join(([k["ort"]] if k.get("ort") else []) + k["kanaele"]))}</span></span>
               <span class="material-symbols-outlined text-bronze group-hover:translate-x-1 transition-transform">arrow_forward</span>
             </div>
           </a>""")
@@ -538,7 +539,7 @@ def uebersicht(alle):
         "hasPart": [{"@type": "WebPage", "name": k["name"], "url": f"{SITE}/pages/ergebnisse-{k['slug']}.html"} for k in alle],
     }
     breadcrumb = [("Home", f"{SITE}/"), ("Ergebnisse", url)]
-    description = (f"Echte Zahlen statt Versprechen: über {total_gerundet} Videoaufrufe für Gastro-Betriebe in der Schweiz. "
+    description = (f"Echte Zahlen statt Versprechen: über {total_gerundet} Videoaufrufe für Schweizer KMU. "
                    "Die Social-Media-Ergebnisse unserer Kunden, monatlich aktualisiert.")
     body = f"""      <!-- HERO -->
       <section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter mb-32 relative">
@@ -561,7 +562,7 @@ def uebersicht(alle):
           <p class="md:col-span-7 font-display font-black text-[64px] md:text-[120px] text-stark-white leading-none tracking-tighter">{total_gerundet}+</p>
           <div class="md:col-span-5">
             <p class="font-display text-2xl uppercase text-bronze mb-4">Videoaufrufe</p>
-            <p class="text-secondary font-body">für {"einen Gastro-Betrieb" if len(alle) == 1 else f"{len(alle)} Gastro-Betriebe"} auf TikTok, Instagram, Facebook und YouTube, in den jeweils ausgewerteten Zeiträumen.</p>
+            <p class="text-secondary font-body">für {"einen Kunden" if len(alle) == 1 else f"{len(alle)} Kunden"} auf TikTok, Instagram, Facebook und YouTube, in den jeweils ausgewerteten Zeiträumen.</p>
           </div>
         </div>
       </section>

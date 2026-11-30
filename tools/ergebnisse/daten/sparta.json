@@ -1,0 +1,99 @@
+{
+  "slug": "sparta",
+  "reihenfolge": 1,
+  "veroeffentlichen": true,
+  "name": "Sparta Academy",
+  "kurzname": "Sparta",
+  "logo": "sparta.webp",
+  "logo_klasse": "",
+  "branche": "Kampfsport-Schule",
+  "ort": "",
+  "status": "aktiv",
+  "seit": "",
+  "zeitraum": "",
+  "betreuung_text": "Ausgewertet: eine Auswahl von 45 Videos",
+  "kanaele": [
+    "Instagram",
+    "TikTok"
+  ],
+  "stand": "30. November 2026",
+  "stand_iso": "2026-11-30",
+  "aufrufe_total": 80263335,
+  "meta_description": "Sparta Academy: über 80 Millionen Aufrufe auf Instagram und TikTok, ein Reel allein mit 45,1 Mio. Aufrufen. Das Ergebnis-Factsheet von MarkenDing.",
+  "hero": {
+    "zahl": "80 Mio.+",
+    "label": "Aufrufe auf Instagram und TikTok",
+    "text": "Eine Kampfsport-Schule, die weltweit gesehen wird: Ein einziges Reel kam auf Instagram auf 45,1 Millionen Aufrufe, ein Video auf TikTok auf 33,3 Millionen. Zusammen mit den übrigen Videos sind es über 80 Millionen."
+  },
+  "kpis": [
+    {
+      "wert": "45,1 Mio.",
+      "label": "Top-Video Instagram",
+      "sub": "ein einziges Reel",
+      "highlight": true
+    },
+    {
+      "wert": "33,3 Mio.",
+      "label": "Top-Video TikTok",
+      "sub": "ein einziges Video"
+    },
+    {
+      "wert": "45,5 Mio.",
+      "label": "Aufrufe Instagram",
+      "sub": "33 ausgewertete Reels"
+    },
+    {
+      "wert": "34,8 Mio.",
+      "label": "Aufrufe TikTok",
+      "sub": "12 ausgewertete Videos"
+    }
+  ],
+  "videos": {
+    "titel": "Die viralen Videos",
+    "text": "Drei Videos über 500'000 Aufrufe, zwei davon im zweistelligen Millionenbereich. Die Balken zeigen, wie weit sie über allem anderen liegen.",
+    "modus": "einfach",
+    "plattform": "Aufrufe pro Video und Plattform",
+    "fussnote": "Instagram und TikTok runden Werte in Millionen auf eine Nachkommastelle.",
+    "liste": [
+      {
+        "titel": "Füsse mit roten Kappen · Instagram",
+        "wert": 45100000
+      },
+      {
+        "titel": "Watte an den Fersen · TikTok",
+        "wert": 33300000
+      },
+      {
+        "titel": "Füsse mit roten Kappen · TikTok",
+        "wert": 939090
+      },
+      {
+        "titel": "Ferse mit Klebeband · TikTok",
+        "wert": 507308
+      },
+      {
+        "titel": "Watte an den Fersen · Instagram",
+        "wert": 88800
+      },
+      {
+        "titel": "Ferse mit Klebeband · Instagram",
+        "wert": 40500
+      }
+    ]
+  },
+  "erkenntnisse": [
+    {
+      "titel": "Ein Bild, das Fragen stellt",
+      "text": "Die viralen Videos zeigen etwas, das man nicht sofort versteht. Wer wissen will, was passiert, schaut bis zum Ende, und genau das belohnen die Algorithmen."
+    },
+    {
+      "titel": "Viral auf beiden Plattformen",
+      "text": "Die Serie ging auf Instagram (45,1 Mio.) und auf TikTok (33,3 Mio.) durch die Decke. Welches Video wo zündet, ist verschieden, deshalb läuft jedes auf beiden Kanälen."
+    },
+    {
+      "titel": "Wissen als Fundament",
+      "text": "Neben den Hits liefern Tutorials wie Footwork-Drills, Jab-Varianten oder Combat-Fit-Workouts verlässlich Reichweite und zeigen, was die Trainer können."
+    }
+  ],
+  "datenbasis": "Aufrufe pro Video, wie sie am 30. November 2026 auf den öffentlichen Profilen von Sparta Academy angezeigt wurden: 33 Reels auf Instagram (@spartakickboxing) und 12 Videos auf TikTok, davon 3 angeheftete. Ausgewertet wurde eine Auswahl, nicht das ganze Profil. Instagram und TikTok runden grosse Werte, die Summe ist daher ein Näherungswert. Videotitel ohne Text im Video sind beschreibend."
+}
