@@ -1,0 +1,52 @@
+{
+  "slug": "musti-grill",
+  "reihenfolge": 2,
+  "veroeffentlichen": true,
+  "name": "MustiGrill",
+  "kurzname": "MustiGrill",
+  "logo": "musti-grill.webp",
+  "logo_klasse": "",
+  "branche": "Grill-Restaurant",
+  "ort": "Zürich",
+  "status": "aktiv",
+  "seit": "",
+  "zeitraum": "31. August bis 28. November 2026",
+  "kanaele": ["Instagram", "Facebook", "TikTok"],
+  "stand": "28. November 2026",
+  "stand_iso": "2026-11-28",
+  "aufrufe_total": 403205,
+  "meta_description": "MustiGrill Zürich: 804'984 Aufrufe in 90 Tagen, 175'241 erreichte Personen, +494 Follower. Das Ergebnis-Factsheet von MarkenDing.",
+  "hero": {
+    "zahl": "804'984",
+    "label": "Aufrufe in 90 Tagen",
+    "text": "Reels, Stories und Beiträge für MustiGrill haben in drei Monaten über 800'000 Aufrufe erzielt. 175'241 Personen wurden erreicht, und jede von ihnen hat die Inhalte im Schnitt 4,6-mal gesehen."
+  },
+  "kpis": [
+    {"wert": "175'241", "label": "Erreichte Personen", "sub": "Betrachter in 90 Tagen"},
+    {"wert": "403'205", "label": "Reel-Aufrufe", "sub": "die Hälfte aller Aufrufe"},
+    {"wert": "125'597", "label": "Story-Aufrufe", "sub": "Kontakt zur Stamm-Community"},
+    {"wert": "+494", "label": "Neue Follower", "sub": "netto, in 90 Tagen", "highlight": true}
+  ],
+  "videos": {
+    "titel": "Die stärksten Reels",
+    "text": "Die Spitzenreiter verbinden ein bekanntes Gesicht mit einem klaren Thema: Suppe an kalten Tagen, ein Streit am Tisch, ein Abend am Boxkampf.",
+    "modus": "einfach",
+    "plattform": "Instagram",
+    "fussnote": "Instagram rundet Werte ab 10'000 auf Hunderter.",
+    "liste": [
+      {"titel": "Warme Suppen an kalten Tagen", "wert": 38200},
+      {"titel": "Beruhig dich doch!", "wert": 33300},
+      {"titel": "Bei der RWS", "wert": 17700},
+      {"titel": "POV: Coach Ruins Your Dinner", "wert": 15100},
+      {"titel": "Baklava für alle!", "wert": 14100},
+      {"titel": "Auf Uber Eats", "wert": 8772},
+      {"titel": "POV: Der Typ, den nichts aus der Ruhe bringt", "wert": 8332}
+    ]
+  },
+  "erkenntnisse": [
+    {"titel": "Ein Gesicht, das man kennt", "text": "Die meistgesehenen Reels zeigen das Gesicht von MustiGrill direkt in die Kamera, allen voran «Warme Suppen an kalten Tagen» mit 38'200 Aufrufen. Wer das Gesicht kennt, kommt wieder."},
+    {"titel": "Humor holt neue Leute", "text": "Kleine Szenen und POV-Formate wie «Beruhig dich doch!» (33'300) oder «Coach Ruins Your Dinner» (15'100) werden über die eigene Community hinaus ausgespielt."},
+    {"titel": "Präsenz über das Restaurant hinaus", "text": "Auftritte wie «Bei der RWS» (17'700) zeigen MustiGrill dort, wo die Zielgruppe ihre Freizeit verbringt, und machen den Namen bekannt."}
+  ],
+  "datenbasis": "Meta Business Suite, alle Inhalte, 90 Tage (31. August bis 28. November 2026), sowie Aufrufe pro Reel auf dem Instagram-Profil @mustigrillzh, Stand 28. November 2026. Das Total umfasst Reels, Stories und Beiträge."
+}

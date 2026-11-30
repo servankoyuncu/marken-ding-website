@@ -302,7 +302,7 @@ def render_videos(k):
     else:
         top = max(x["wert"] for x in v["liste"])
         for x in v["liste"]:
-            klasse = "bar-gold" if x["gesicht"] else "bar-neutral"
+            klasse = "bar-gold" if x.get("gesicht", True) else "bar-neutral"
             rows.append(f"""            <li class="grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-center">
               <span class="md:col-span-3 font-body text-sm text-stark-white md:text-right">«{e(x["titel"])}»</span>
               <div class="md:col-span-9 flex items-center gap-4">
@@ -310,15 +310,18 @@ def render_videos(k):
                 <b class="w-40 shrink-0 font-display text-lg">{zahl(x["wert"])}</b>
               </div>
             </li>""")
-        legende = ('<span class="flex items-center gap-2"><span class="w-3 h-3 bar-gold inline-block"></span>Mit Person vor der Kamera</span>'
-                   '<span class="flex items-center gap-2"><span class="w-3 h-3 bar-neutral inline-block"></span>Nur Produkt oder Logo</span>')
+        if v["modus"] == "gesicht":
+            legende = ('<span class="flex items-center gap-2"><span class="w-3 h-3 bar-gold inline-block"></span>Mit Person vor der Kamera</span>'
+                       '<span class="flex items-center gap-2"><span class="w-3 h-3 bar-neutral inline-block"></span>Nur Produkt oder Logo</span>')
+        else:  # "einfach": eine Plattform, eine Farbe
+            legende = f'<span class="flex items-center gap-2"><span class="w-3 h-3 bar-gold inline-block"></span>{e(v.get("plattform", ""))}</span>'
     return f"""      <!-- VIDEOS -->
       <section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-section-gap relative z-10">
 {section_head("Top-Videos", e(v["titel"]), v["text"])}        <div class="flex flex-wrap gap-6 text-xs text-secondary font-body uppercase tracking-widest mb-8 reveal-on-scroll">{legende}</div>
         <ol class="space-y-5 reveal-on-scroll">
 {chr(10).join(rows)}
         </ol>
-        <p class="text-tertiary text-xs font-body mt-8">Aufrufe pro Video, Stand {e(k["stand"])}.</p>
+        <p class="text-tertiary text-xs font-body mt-8">Aufrufe pro Video, Stand {e(k["stand"])}.{(" " + e(v["fussnote"])) if v.get("fussnote") else ""}</p>
       </section>
 """
 
@@ -556,7 +559,7 @@ def uebersicht(alle):
           <p class="md:col-span-7 font-display font-black text-[64px] md:text-[120px] text-stark-white leading-none tracking-tighter">{total_gerundet}+</p>
           <div class="md:col-span-5">
             <p class="font-display text-2xl uppercase text-bronze mb-4">Videoaufrufe</p>
-            <p class="text-secondary font-body">für {"einen Gastro-Betrieb" if len(alle) == 1 else f"{len(alle)} Gastro-Betriebe"} auf TikTok und Instagram, in den jeweils ausgewerteten Zeiträumen.</p>
+            <p class="text-secondary font-body">für {"einen Gastro-Betrieb" if len(alle) == 1 else f"{len(alle)} Gastro-Betriebe"} auf TikTok, Instagram und Facebook, in den jeweils ausgewerteten Zeiträumen.</p>
           </div>
         </div>
       </section>
