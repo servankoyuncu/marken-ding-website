@@ -11,7 +11,10 @@
   "status": "aktiv",
   "seit": "Juni 2026",
   "zeitraum": "Juni bis November 2026",
-  "kanaele": ["TikTok", "Instagram"],
+  "kanaele": [
+    "TikTok",
+    "Instagram"
+  ],
   "stand": "27. November 2026",
   "stand_iso": "2026-11-27",
   "aufrufe_total": 451973,
@@ -22,28 +25,78 @@
     "text": "Seit Juni 2026 betreuen wir Mados auf TikTok und Instagram. In sechs Monaten kamen über 450'000 Aufrufe zusammen. 83 % der TikTok-Aufrufe stammen von Leuten, die Mados vorher noch nicht gefolgt sind."
   },
   "kpis": [
-    {"wert": "384'400", "label": "Aufrufe TikTok", "sub": "83,4 % über die «Für dich»-Seite"},
-    {"wert": "67'573", "label": "Aufrufe Instagram", "sub": "Reels"},
-    {"wert": "4'900", "label": "Mal geteilt", "sub": "62 Shares auf 100 Likes (TikTok)", "highlight": true},
-    {"wert": "1'794", "label": "Follower", "sub": "TikTok, 8'172 Likes"}
+    {
+      "wert": "384'400",
+      "label": "Aufrufe TikTok",
+      "sub": "83,4 % über die «Für dich»-Seite"
+    },
+    {
+      "wert": "67'573",
+      "label": "Aufrufe Instagram",
+      "sub": "Reels"
+    },
+    {
+      "wert": "4'900",
+      "label": "Mal geteilt",
+      "sub": "62 Shares auf 100 Likes (TikTok)",
+      "highlight": true
+    },
+    {
+      "wert": "1'794",
+      "label": "Follower",
+      "sub": "TikTok, 8'172 Likes"
+    }
   ],
   "videos": {
     "titel": "Die stärksten Videos",
     "text": "TikTok liefert den Grossteil der Reichweite. Die gleichen Videos holen dort im Schnitt sechsmal so viele Aufrufe wie auf Instagram.",
     "modus": "plattformen",
     "liste": [
-      {"titel": "Bis bald in Mados!", "tiktok": 72489, "instagram": 4130},
-      {"titel": "Pizza für 20.-", "tiktok": 46298, "instagram": 1264},
-      {"titel": "Pide für 20.-", "tiktok": 37455, "instagram": 1764},
-      {"titel": "Ali am Tisch", "tiktok": 30096, "instagram": 2998},
-      {"titel": "Ali in Uster", "tiktok": 29496, "instagram": 0},
-      {"titel": "Kids bestellen", "tiktok": 14618, "instagram": 2320}
+      {
+        "titel": "Bis bald in Mados!",
+        "tiktok": 72489,
+        "instagram": 4130
+      },
+      {
+        "titel": "Pizza für 20.-",
+        "tiktok": 46298,
+        "instagram": 1264
+      },
+      {
+        "titel": "Pide für 20.-",
+        "tiktok": 37455,
+        "instagram": 1764
+      },
+      {
+        "titel": "Ali am Tisch",
+        "tiktok": 30096,
+        "instagram": 2998
+      },
+      {
+        "titel": "Ali in Uster",
+        "tiktok": 29496,
+        "instagram": 0
+      },
+      {
+        "titel": "Kids bestellen",
+        "tiktok": 14618,
+        "instagram": 2320
+      }
     ]
   },
   "erkenntnisse": [
-    {"titel": "Gesichter schlagen Food-Bilder", "text": "Videos mit Ali und dem Team holen die meisten Aufrufe, «Bis bald in Mados!» allein 76'619. Reine Stimmungsbilder ohne Hook bleiben auf beiden Plattformen deutlich zurück."},
-    {"titel": "Der Preis als Hook", "text": "«Pizza für 20.-» (47'562) und «Pide für 20.-» (39'219) gehören zu den stärksten Videos. Sie bestätigen die Positionierung: Kebab muss kein Luxus sein."},
-    {"titel": "Videos, die man weiterschickt", "text": "4'900 Shares auf TikTok, 62 auf 100 Likes. Für ein lokales Restaurant ist das der wertvollste Hebel: Wer ein Video teilt, sagt damit «da müssen wir hin»."}
+    {
+      "titel": "Gesichter schlagen Food-Bilder",
+      "text": "Videos mit Ali und dem Team holen die meisten Aufrufe, «Bis bald in Mados!» allein 76'619. Reine Stimmungsbilder ohne Hook bleiben auf beiden Plattformen deutlich zurück."
+    },
+    {
+      "titel": "Der Preis als Hook",
+      "text": "«Pizza für 20.-» (47'562) und «Pide für 20.-» (39'219) gehören zu den stärksten Videos. Sie bestätigen die Positionierung: Kebab muss kein Luxus sein."
+    },
+    {
+      "titel": "Videos, die man weiterschickt",
+      "text": "4'900 Shares auf TikTok, 62 auf 100 Likes. Für ein lokales Restaurant ist das der wertvollste Hebel: Wer ein Video teilt, sagt damit «da müssen wir hin»."
+    }
   ],
   "lokal": {
     "zahl": "12×",

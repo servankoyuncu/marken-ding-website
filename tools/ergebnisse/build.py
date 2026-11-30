@@ -217,6 +217,8 @@ def status_badge(k):
 
 
 def betreuung_text(k):
+    if k.get("betreuung_text"):
+        return k["betreuung_text"]
     if k["status"] == "abgeschlossen":
         return f'Betreut {k["zeitraum"]}'
     if k.get("seit"):
